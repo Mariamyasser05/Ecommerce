@@ -1,0 +1,12 @@
+import React from 'react'
+import { Navigate } from 'react-router-dom'
+
+export default function Protect({children}) {
+    if(localStorage.getItem("usertoken")){
+        return children
+    }
+    else{
+        return <Navigate to={"/login"}></Navigate>
+    }
+
+}
