@@ -47,7 +47,7 @@ const [selected,setselected]=useState(null)
     <section className='container my-10 py-10 mx-auto'>
     <div className='mt-10 text-center '>
     <h1 className='text-black text-4xl font-bold'>Featured Products</h1>
-    <p className='mt-10'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, laboriosam?</p>
+    <p className='mt-10'>Lorem ipsum dol sit amet consectetur adipisicing elit. Maxime, laboriosam?</p>
     </div>
 
     <div className="grid my-7 gap-10 w-[85%] mx-auto md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
